@@ -1,7 +1,8 @@
 Welcome to the mjEngineCPP wiki!
 
-The documentation will be very rough in the beginning and mostly as a mental repository for the author.
-But eventually it will be improved.
+The documentation will be very rough in the beginning and mostly as a repository for notes for the author.
+But eventually it will be improved into something others can read.
 
 
-AI/[[mjAutomaton]]
+ai/[[mjAutomaton]]
+graphics/animation/[[mjAnimationKeyframe]]
